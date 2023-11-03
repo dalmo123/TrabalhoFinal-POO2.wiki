@@ -2,6 +2,7 @@
 ***
 #  > Introdução
 > O sistema de gerenciamento de estacionamento desenvolvido para o trabalho final de Programação Orientada a Objetos 2 (POO2) é projetado para controlar e administrar operações em estacionamentos. O sistema oferece funcionalidades para o gerenciamento das vagas disponíveis, verificação de ocupação, e permite a criação e controle de tickets vinculados aos veículos.
+Este sistema tem como objetivo proporcionar uma experiência eficiente para usuários e administradores, simplificando a gestão e operação de estacionamentos.
 
 ***
 
