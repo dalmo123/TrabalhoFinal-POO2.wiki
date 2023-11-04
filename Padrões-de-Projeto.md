@@ -1,6 +1,6 @@
 # 2. Padrões de Projeto
 
-Abaixo estão os padroes de projetos utilizados para o desenvolvimento do sistema.
+Abaixo estão os padroes de projetos utilizados no desenvolvimento do sistema.
 
 ##  ● Padrão Adapter
 
