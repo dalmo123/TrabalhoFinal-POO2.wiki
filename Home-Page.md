@@ -4,8 +4,19 @@
 
 ● O sistema de gerenciamento de estacionamento desenvolvido para o trabalho final de Programação Orientada a Objetos 2 (POO2) é projetado para controlar e administrar operações em estacionamentos. Funciona como um API BACKEND, operando via chamadas HTTPS, fornecendo funcionalidades para o gerenciamento das vagas disponíveis, verificação de ocupação e permitindo a criação e controle de tickets vinculados aos veículos.
 
-Este sistema tem como objetivo proporcionar uma experiência eficiente para usuários e administradores, simplificando a gestão e operação de estacionamentos, permitindo a integração com outras aplicações por meio de chamadas HTTPS.
+● Este sistema tem como objetivo proporcionar uma experiência eficiente para usuários e administradores, simplificando a gestão e operação de estacionamentos, permitindo a integração com outras aplicações por meio de chamadas HTTPS.
 
+
+● Fluxograma do sistema::
+   1. cria-se um estacionamento.
+   2. adiciona um veiculo.
+   3. cria um ticket para o veiculo.
+   4. faz o calculo do preço do ticket na hora que o cliente for sair.
+   5. fecha o ticket.
+   6. remove carro do estacionamento.
+
+Obs: Dentre essas operações diversas outras coisas acontecem simultaneamente, no entanto, esse é apenas uma base de como pode ser utilizado
+o sistema, um fluxograma básico.
 ***
 
 # Motivação.
