@@ -24,7 +24,7 @@ private final List<PaymentCalculationStrategy> paymentStrategies;
 
 
 ```
-public Vehicle createVehicle(AddVehicleRequest vehicleRequest) {
+    public Vehicle createVehicle(AddVehicleRequest vehicleRequest) {
         String type = vehicleRequest.getType();
         Vehicle createdVehicle = vehicleFactory.createVehicle(type);
 
@@ -32,6 +32,8 @@ public Vehicle createVehicle(AddVehicleRequest vehicleRequest) {
         createdVehicle.setModel(vehicleRequest.getModel());
         createdVehicle.setColor(vehicleRequest.getColor());
         createdVehicle.setNrRodas(vehicleRequest.getNrRodas());
+        createdVehicle.setParkingLotId(vehicleRequest.getParkingLotId());
+        createdVehicle.setParkingTicketId(vehicleRequest.getParkingTicketId());
 
         return vehicleRepository.save(createdVehicle);
     }
